@@ -47,7 +47,7 @@ npm run build
 npm run preview
 ```
 
-The Vite production build is ready for static hosting on Vercel. WebGL support is required.
+The Vite production build is ready for static hosting on Vercel. WebGL2 is recommended; a Canvas2D compatibility renderer is used when WebGL is unavailable.
 
 ## Credits
 

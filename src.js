@@ -1,7 +1,9 @@
 import * as T from 'three';
 import './style.css';
+import { CanvasRenderer } from './fallback.js';
 const $=id=>document.getElementById(id), scene=new T.Scene(), camera=new T.PerspectiveCamera(54,innerWidth/innerHeight,.1,250);
-const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+let renderer;
+try { const testCanvas=document.createElement('canvas'); if(!testCanvas.getContext('webgl2')) throw new Error('WebGL2 unavailable'); renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'}); } catch { renderer=new CanvasRenderer(); document.documentElement.dataset.renderer='compatible'; }
 renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;$('world').append(renderer.domElement);
 scene.background=new T.Color('#b6c8b7');scene.fog=new T.FogExp2('#b6c8b7',.018);
 scene.add(new T.HemisphereLight('#fff1ce','#405451',2.2));
