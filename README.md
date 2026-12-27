@@ -57,4 +57,6 @@ Created as an original platforming game using Three.js and Vite. Its code, explo
 
 ## Release notes
 
-v1.0 — initial playable browser release. Build, title screen, desktop controls, help/pause and mobile controls smoke-tested in Chromium; full end-to-end playthrough and wide hardware performance testing are not yet completed.
+The illustrated title menu includes a chapter picker for practice. Only a full adventure can set a personal best, stored locally in the browser. The HUD tracks remaining lives, the three-shard goal and progress toward the beacon. Chapter practice and full adventures share the same controls.
+
+The production build and browser flows were tested in Chromium with WebGL and the compatibility renderer. A scripted run using movement and jumps reached the final victory screen across all three chapters. Phone tests used emulated touch viewports.
