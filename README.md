@@ -1,3 +1,60 @@
 # AUREL — Skybound Trials
 
-An original 3D browser platformer by **Samer Tallauze**. The production game and screenshots are being added in the next commit.
+**An original 3D adventure by Samer Tallauze**
+
+[Play AUREL](https://mario.samertall.com) · [Creator portfolio](https://samertall.com)
+
+![AUREL title screen](docs/title-screen.jpg)
+
+A cinematic sky-island platformer. Explore three distinct worlds, recover luminous shards, evade guardians and restore the ancient beacons.
+
+## Screenshots
+
+![Desktop gameplay in the Verdant Reach](docs/gameplay.jpg)
+
+![Landscape mobile gameplay with touch controls](docs/mobile.jpg)
+
+*Screenshots captured from the actual game.*
+
+## Features
+
+- Three procedurally decorated chapters: The Verdant Reach, The Amber Expanse and The Celestial Vault.
+- Real-time 3D rendering with directional shadows, atmosphere, floating islands and a custom explorer character.
+- Movement across depth lanes, double jump, air dash, collectibles, moving guardians, checkpoints and energy.
+- Chapter progression, run timer, pause, instructions, game-over and replay flows.
+- Responsive HUD and touch controls. No installation or account required.
+
+## Controls
+
+| Action | Keyboard | Touch |
+|---|---|---|
+| Move | A / D or left / right | Left / right arrows |
+| Change lanes | W / S or up / down | Up / down arrows |
+| Jump / double jump | Space | Jump |
+| Dash | Shift | Dash |
+| Pause | Esc | Pause button |
+
+Collect at least three shards in each chapter to activate its beacon. Avoid guardians and land on the floating islands; the middle island is a checkpoint.
+
+## Run locally
+
+Requires Node.js 20.19+ or 22.12+.
+
+```sh
+npm ci
+npm run dev
+npm run build
+npm run preview
+```
+
+The Vite production build is ready for static hosting on Vercel. WebGL support is required.
+
+## Credits
+
+Game concept, product direction, and branding: **Samer Tallauze** (SamerTall Interactive Studio).
+
+Created as an original platforming game using Three.js and Vite. Its code, explorer, setting, levels, and procedural geometry are distinct from the referenced game. No Nintendo game assets, music, or level layouts are used. This is an independent project with no affiliation with Nintendo.
+
+## Release notes
+
+v1.0 — initial playable browser release. Build, title screen, desktop controls, help/pause and mobile controls smoke-tested in Chromium; full end-to-end playthrough and wide hardware performance testing are not yet completed.
